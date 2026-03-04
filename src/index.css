@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+html, body, #root {
+  height: 100%;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+  visibility: hidden;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
