@@ -13,17 +13,12 @@ export default function App() {
 
   return (
     <div className="h-screen w-screen flex overflow-hidden">
-
-      {/* LEFT SIDE - DETAILS */}
       <div className="w-full md:w-[420px] bg-white shadow-xl h-full overflow-y-auto border-r z-10">
         {loading ? <LoadingSkeleton /> : <PlaceContent />}
       </div>
-
-      {/* RIGHT SIDE - REAL MAP */}
       <div className="flex-1 h-full">
         <MapView />
       </div>
-
     </div>
   );
 }
